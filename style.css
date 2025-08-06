@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5; /* optional: adds light contrast */
+}
+
+h3, p {
+    margin-top: -10px;
+    margin-bottom: 10px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: auto; /* changed from fixed 200px to auto */
+    width: 60%;
+    margin: 150px auto;
+    padding: 30px 20px; /* added padding for spacing inside */
+    font-family: 'Courier New', Courier, monospace;
+    background-color: beige;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    text-align: center;
+}
+
+button {
+    margin: 20px;
+    padding: 8px 16px;
+    background-color: white;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    font-size: 15px;
+    box-shadow: 1px 1px 6px rgba(0, 0, 0, 0.4);
+    background-color: #eee;
+}
